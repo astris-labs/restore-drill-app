@@ -1,0 +1,8 @@
+{
+  "name": "restore-drill-app",
+  "private": true,
+  "description": "Astris restore drill helper: runs one SQL statement from DRILL_SQL against DATABASE_URL.",
+  "dependencies": {
+    "pg": "8.16.3"
+  }
+}
